@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600238910762",
+    "project_id": "dealgo-f1026",
+    "storage_bucket": "dealgo-f1026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600238910762:android:cad7d1385f6037e62cc253",
+        "android_client_info": {
+          "package_name": "com.dealgo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6tG8kWmNTX1JbGk0xZEDA_smB5vZrTYU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
